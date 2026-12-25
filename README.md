@@ -1,4 +1,4 @@
- ## 🛍️ Customer Behaviour Analysis Report
+ # 🛍️ Customer Behaviour Analysis Report
 
 ## 🎯 Objective
    * To study customer purchasing behaviour across product categories, age groups and subscription status,
